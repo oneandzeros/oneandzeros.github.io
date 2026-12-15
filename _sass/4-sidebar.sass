@@ -95,34 +95,45 @@
 
 
 .sidebar-tools
-  padding: 18px 14px
+  padding: 16px 14px 18px
   border-bottom: 1px solid $tag-border-color
 
 .sidebar-tools-label
   margin: 0 0 8px
-  font-size: 11px
+  font-size: $tool-label-font-size
   letter-spacing: .12em
   text-align: center
   color: $tag-color
 
 .sidebar-tool-link
-  display: block
-  padding: 9px 8px
-  font-size: $tag-font-size
-  line-height: 1.45
+  display: flex
+  min-height: 44px
+  padding: 8px 10px
+  align-items: center
+  justify-content: center
+  font-size: $tool-link-font-size
+  line-height: 1.35
   text-align: center
   text-decoration: none
-  color: $tag-active-color
-  background: rgba(255, 255, 255, .08)
-  border: 1px solid $tag-border-color
+  white-space: nowrap
+  color: $tool-color
+  background: $tool-bg
+  border: 1px solid $tool-border-color
   border-radius: 2px
-  outline: none
   transition: color .15s linear, background .15s linear, border-color .15s linear
-  &:hover,
+  & + &
+    margin-top: 8px
+  &:hover
+    color: #FFF
+    background: $tool-bg-hover
+    border-color: $tool-color
   &:focus
-    color: $tag-hover-color
-    background: $toc-bg
-    border-color: $toc-bg
+    color: #FFF
+    background: $tool-bg-hover
+    border-color: $tool-color
+  &:focus-visible
+    outline: 2px solid #FFF
+    outline-offset: 2px
 
 
 // Sidebar Right
